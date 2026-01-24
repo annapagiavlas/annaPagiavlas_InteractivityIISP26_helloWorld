@@ -1,0 +1,82 @@
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #333;
+  background-color: #d0f0c0;
+  margin: 20px;
+  padding: 0;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+h1 {
+    font-size: 12px;
+}
+
+.container { 
+  background-color: #f7c6c7;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.two-columns {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.image-container {
+  height: 200px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  position: static;
+  transition: transform 0.5s;
+}
+
+.image-container img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+a {
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #ff6666;
+}
+
+.animated-box {
+  width: 100px;
+  height: 100px;
+  background-color: #ffb6b9;
+  margin: 20px auto;
+  border-radius: 8px;
+  animation: bounce 2s infinite alternate;
+}
+
+.center-text {
+    text-align: center;
+}
+@keyframes bounce {
+    from {
+        transform:translateY(0);
+    }
+    to {
+        transform: translateY(-30)
+    }
+}
