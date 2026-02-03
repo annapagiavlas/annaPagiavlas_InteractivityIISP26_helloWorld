@@ -1,0 +1,68 @@
+<!DOCTYPE html>   
+<html lang="en"> 
+
+<head> 
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My JavaScript Page</title>
+</head> 
+
+<body>
+
+    <section id="JSdemo">
+
+       <button
+       ondblclick="alert('you are finishing the assignment')"
+       id="colorChangeButton">
+       double click alert button 
+    </button>
+
+      <button
+        onmouseover="alert('you are finishing the assignment')"
+        id="colorChangeButton">
+        this is a button
+    </button>    
+        
+        <button 
+            onmouseout="this.classList.add('newClass')"
+              id="colorChangeButton"
+              style="background-color:white;color:black;">
+              this is a button
+            </button>
+
+              <p> I can feed my dog her favorite things! </p>
+
+              <select
+              id="dogFood"
+              onchange="
+              document.getElementById('dogReaction').innerHTML =
+              'She gets so excited when I give her ' + this.value + '!';
+              document.getElementById('dogReaction').style.opacity = 1;
+              "
+              >
+                <option value="" disabled selected>choose a treat</option>
+                <option value="mozzarella">mozzarella</option>
+                <option value="bread">bread</option>
+                <option value="apples">apples</option>
+    </select>
+
+<p id="dogReaction" style="opacity:0; transition: opacity 0.6s;"></p>
+
+            
+<style>
+    .newClass{
+        opacity:0;
+    }
+</style>
+
+    </section>
+
+<style>
+    #colorChangeButton{
+        background-color: red;
+    }
+</style>
+
+</body>
+
+</html>
